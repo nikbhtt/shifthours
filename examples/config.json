@@ -1,0 +1,9 @@
+{
+  "shifts": {
+    "GEN": {"start": "09:30", "end": "18:30", "grace_minutes": 10, "break_minutes": 60, "full_day_hours": 8, "half_day_hours": 4},
+    "EARLY": {"start": "06:00", "end": "14:00", "grace_minutes": 5, "break_minutes": 30, "full_day_hours": 7.5, "half_day_hours": 4},
+    "NIGHT": {"start": "22:00", "end": "06:00", "grace_minutes": 10, "break_minutes": 30, "full_day_hours": 7.5, "half_day_hours": 4}
+  },
+  "policy": {"double_tap_minutes": 3, "ot_after_minutes": 30, "ot_round_minutes": 30, "late_marks_per_half_day": 3},
+  "holidays": ["2026-12-25"]
+}

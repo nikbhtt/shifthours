@@ -1,0 +1,11 @@
+employee_id,name,shift,weekly_off
+E01,Anita Rao,GEN,sun
+E02,Vikram Shah,GEN,sun
+E03,Pooja Nair,GEN,sat|sun
+E04,Rahul Verma,GEN,sun
+E05,Sunita Devi,EARLY,sun
+E06,Mohan Lal,EARLY,sun
+E07,Imran Khan,EARLY,mon
+E08,Deepak Yadav,NIGHT,sun
+E09,Ravi Kumar,NIGHT,sun
+E10,Kavita Joshi,GEN,sun
