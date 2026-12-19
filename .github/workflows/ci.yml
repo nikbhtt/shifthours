@@ -1,0 +1,19 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -e ".[dev]"
+      - run: pytest -q
+      - name: Example month
+        run: |
+          python examples/make_examples.py
+          shifthours run --punches examples/punches.csv --employees examples/employees.csv --config examples/config.json --month 2026-12 -o attendance.xlsx --csv-dir out
