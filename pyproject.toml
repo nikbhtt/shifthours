@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shifthours"
+version = "0.1.0"
+description = "Turn raw biometric attendance punches into payroll-ready hours: shifts, night shifts, late marks, overtime and missed-punch exceptions, exported to Excel."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Nikhil Bhatt"}]
+requires-python = ">=3.10"
+dependencies = ["openpyxl>=3.1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+shifthours = "shifthours.cli:main"
+
+[tool.setuptools]
+packages = ["shifthours"]
